@@ -5,7 +5,7 @@ function ColorButton(){
 
     return <div>
         <p style={{color: color}}>Покрась меня в другой цвет</p>
-        <button onClick={()=>setColor(color=>color=='red'?color='blue':color='red')}>Покрасить</button>
+        <button onClick={()=>setColor(color=>color=='red'?'blue':'red')}>Покрасить</button>
     </div>
 }
 
